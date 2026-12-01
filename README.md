@@ -51,3 +51,14 @@ The continuous adaptation experiment also highlighted the limitations of the dri
 | File | Description |
 |---|---|
 | `HyperparameterSelection.ipynb` | Hyperparameter evaluation and selection for NeuralBandit1. |
+
+## Environment
+
+| Dependency | Version |
+|---|---|
+| Python | 3.13.18 |
+| PyTorch | 2.14.1+cpu |
+| NumPy | 2.4.6 |
+| pandas | 2.2.3 |
+| scikit-learn | 1.6.1 |
+| Matplotlib | 3.10.0 |
