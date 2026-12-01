@@ -51,6 +51,8 @@ The continuous adaptation experiment also highlighted the limitations of the dri
 | File | Description |
 |---|---|
 | `HyperparameterSelection.ipynb` | Hyperparameter evaluation and selection for NeuralBandit1. |
+| `AdaptiveNeuralBandit.ipynb` | Algorithm implementations, experiments, and results. |
+| `Improving_Adaptation_to_Concept_Drift.pdf` | Final research paper. |
 
 ## Environment
 
@@ -62,3 +64,15 @@ The continuous adaptation experiment also highlighted the limitations of the dri
 | pandas | 2.2.3 |
 | scikit-learn | 1.6.1 |
 | Matplotlib | 3.10.0 |
+
+## Setup and Reproduction
+
+- Open `AdaptiveNeuralBandit.ipynb` in Google Colab and run all cells.
+- Optional: Run `HyperparameterSelection.ipynb` first to reproduce
+  the hyperparameter selection experiments. Otherwise, the main notebook
+  uses the previously selected NB1 configuration (5 hidden neurons,
+  learning rate of 0.01).
+
+The dataset is downloaded and preprocessed automatically.
+Checkpoints are saved to Google Drive, allowing training to resume
+from where it left off.
